@@ -1,23 +1,23 @@
 
-# iOS 27.0.1 Carrier Bundles
+# iOS 27.3 Carrier Bundles
 
-This repo contains the Carrier Bundles currently bundled with iOS version 27.0.1 for the iPhone 18 Pro.
+This repo contains the Carrier Bundles currently bundled with iOS version 27.3 for the iPhone 18 Pro Max.
 ## Last Extraction Metadata
 
 #### Last Extraction Time
-`2026-09-29 06:56:33 UTC`
+`2026-12-15 14:55:37 UTC`
 
 #### iOS Build Info
 
 | iOS Version | iOS Build | iOS Build Timestamp |
 | :-------- | :------- | :------------------ |
-| 27.0.1 | 24A446 | 26 Sep 2026 14:13:11 UTC |
+| 27.3 | 24C69 | 15 Nov 2026 00:12:05 UTC |
 
 #### iOS Device Info
 
 | Device Name | Device Identifier |
 | :-------- | :------- |
-| iPhone 18 Pro | iPhone19,2 |
+| iPhone 18 Pro Max | iPhone19,3 |
 
 ## Folder Explanations
 
